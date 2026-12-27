@@ -1,8 +1,9 @@
-FROM alpine:3.23.4
+ARG ALPINE_LINUX_VERSION=latest
+FROM alpine:${ALPINE_LINUX_VERSION}
 
 ARG BUILD_DATE
 
-ARG SQUID_VERSION=7.5-r0
+ARG SQUID_VERSION=7.8-r0
 
 LABEL org.opencontainers.image.created="$BUILD_DATE" \
       org.opencontainers.image.authors="Matthias Preu" \
